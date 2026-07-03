@@ -1,0 +1,11 @@
+{
+  "scripts": {
+    "dev": "nodemon server.js",
+    "build": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14",
+    "socket.io": "^4.8.3"
+  }
+}
